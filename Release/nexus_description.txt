@@ -1,0 +1,114 @@
+[center][size=6][b][color=#4A90D9]ADS MOD[/color][/b][/size]
+[size=3][i]Proper aim-down-sights for every ranged weapon.[/i][/size][/center]
+
+[line]
+
+[center][size=4]Adds real aim-down-sights (ADS) to Schedule I. When you right-click to aim, the weapon moves to an accurate iron-sight position instead of the default offset. Comes with pre-tuned profiles for the M1911 and Revolver — works out of the box.[/size][/center]
+
+[line]
+
+[line]
+
+[heading]What It Does[/heading]
+
+When you hold right-click to aim, this mod smoothly moves the weapon viewmodel to a proper iron-sight position. The transition uses the game's built-in aim interpolation, so it feels natural and responsive.
+
+[list]
+[*][b]M1911 (Pistol)[/b] — Pre-tuned ADS profile included
+[*][b]Revolver[/b] — Pre-tuned ADS profile included
+[*][b]Any other ranged weapon[/b] — Automatically detected, uses default offsets (customizable via JSON)
+[/list]
+
+No keybinds to remember. No configuration needed. Just install and aim.
+
+[line]
+
+[heading]How It Works[/heading]
+
+[list=1]
+[*]Equip any ranged weapon (pistol, revolver, etc.)
+[*]Hold [b]right-click[/b] to aim down sights
+[*]The weapon smoothly transitions to the iron-sight position
+[*]Release to return to the default hip-fire position
+[/list]
+
+The mod detects which weapon you're holding and applies the correct ADS profile automatically.
+
+[line]
+
+[heading]In-Game Phone App[/heading]
+
+The mod includes a phone app called [b]ADS Config[/b] that displays:
+
+[list]
+[*]Your currently equipped weapon and its active profile
+[*]All available weapon profiles with their position and rotation offsets
+[*]Info on how to customize offsets via the JSON config file
+[/list]
+
+[line]
+
+[heading]Custom Profiles (Advanced)[/heading]
+
+Want to fine-tune the ADS position for a weapon? You can override any profile by editing the config file:
+
+[code]Schedule I/UserData/ADSMod_profiles.json[/code]
+
+Example:
+[code]{
+  "Equippable_RangedWeapon": {
+    "PosX": -0.034,
+    "PosY": 0.014,
+    "PosZ": -0.016,
+    "RotX": -0.5,
+    "RotY": -5.0,
+    "RotZ": 0.0
+  },
+  "Equippable_Revolver": {
+    "PosX": -0.016,
+    "PosY": 0.008,
+    "PosZ": 0.0,
+    "RotX": -2.0,
+    "RotY": -11.0,
+    "RotZ": 0.0
+  }
+}[/code]
+
+Values in the JSON file override the built-in defaults. Add any weapon type by its class name to create a new profile.
+
+[line]
+
+[heading]Installation[/heading]
+
+[list=1]
+[*]Install [url=https://melonwiki.xyz/]MelonLoader[/url] for Schedule I
+[*]Install [url=https://www.nexusmods.com/schedule1/mods/291]S1API[/url] (required dependency)
+[*]Drop [b]ADSMod.dll[/b] into your [b]Schedule I/Mods/[/b] folder
+[*]Launch the game and equip a weapon
+[/list]
+
+[line]
+
+[heading]Good to Know[/heading]
+
+[list]
+[*]Works with [b]any ranged weapon[/b] — new weapons are detected automatically
+[*]Pre-tuned profiles for M1911 and Revolver — no setup required
+[*]Custom profiles persist in [b]UserData/ADSMod_profiles.json[/b]
+[*]Lightweight — no per-frame overhead when no weapon is equipped
+[*]Phone app shows all active profiles at a glance
+[/list]
+
+[line]
+
+[heading]Compatibility[/heading]
+
+[list]
+[*]Fully compatible with all other mods
+[*]Does not modify weapon stats — purely visual
+[*]Works with modded weapons that extend the base ranged weapon class
+[/list]
+
+[line]
+
+[center][size=3][color=#4A90D9]Made by Kowyx[/color][/size][/center]
